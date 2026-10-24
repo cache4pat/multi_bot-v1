@@ -46,11 +46,12 @@ def draw_boot_menu(v_bat, morse_word="---"):
     
     lcd.text16("SW2 -> 'BOT'", 30, 120, lcd.WHITE)
     lcd.text16("SW3 -> 'CAR'", 30, 140, lcd.CYAN)
-    lcd.text16("SW4 -> 'LFV'", 30, 160, lcd.YELLOW)
-    
+
     # Live Morse Output Display
     disp_word = morse_word if morse_word else "---"
-    lcd.text16(f"or CODE: {disp_word}", 30, 190, lcd.GREEN)
+    lcd.text16(f"or CODE: {disp_word}", 30, 160, lcd.GREEN)
+    
+    lcd.text16("SW4 -> 'LFV'", 30, 190, lcd.YELLOW)
     
  
     
