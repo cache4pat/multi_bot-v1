@@ -22,3 +22,10 @@ env/
 venv/
 
 *.deb
+
+# Node / JavaScript dependencies (if applicable)
+node_modules/
+
+# Logs and databases
+*.log
+*.sqlite
