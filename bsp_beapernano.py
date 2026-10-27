@@ -2,6 +2,7 @@
 ================================================================================
 BEAPER - Board Support Package (BSP)
 Module: bsp_beapernano.py
+Legacy Ancestry: Uses June 2026 mirobotech cloned imports on modified BEAPER-Nano hardware
 Description: Low-level pin mapping, hardware registers, switches, and basic BSP routines.
 ================================================================================
 """
