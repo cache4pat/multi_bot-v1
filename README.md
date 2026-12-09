@@ -1,4 +1,4 @@
-# Sumo; Car; & Line Follower Robot Platform - UpDate 10-24-2026 
+# Sumo; Car; & Line Follower Robot Platform - Released 12-09-2026 
 
 A Multi-Personality, MicroPython-based robotics architecture built on the **BEAPER Nano ESP32** chassis. Featuring integrated optical Morse code decoding, web dashboard control (Galaxy Tab A8 & responsive mobile UI), real-time sensor fusion (Sonar, ToF, MPU6050 IMU), and automated boot selection.
 
